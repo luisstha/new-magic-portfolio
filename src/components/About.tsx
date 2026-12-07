@@ -67,13 +67,10 @@ const About = () => {
               ABOUT LUIS
             </h2>
             <p className="font-raleway text-white mb-4 md:mb-6 text-base md:text-lg lg:text-xl leading-relaxed">
-              Luis spent most of his adulthood locked in a room, practicing magic. 
-              Now, he presents the skills he acquired in that room in a highly 
-              entertaining and unique way, often playing the character of the person 
-              he wishes to be in real life.
+              With over <strong>9 years</strong> of experience, Luis Shrestha is one of Nepal's finest sleight-of-hand artists, performing close-up magic, stage magic, and mentalism across a wide range of venues. His experience includes television appearances and performances for leading brands such as Fonepay, Siddhartha Bank, Red Bull, Leapfrog and many more.
             </p>
             <p className="font-raleway text-white text-base md:text-lg lg:text-xl leading-relaxed">
-              Recognized as <em>Nepal's finest sleight of hand artist</em>, Luis quickly became the <em>president of the Nepali Brotherhood of Magicians</em>, the country's only organization dedicated to magicians. His passion for the craft has fostered a strong sense of responsibility toward shaping the future of magic and live performances in Nepal.
+             As <strong>President of the Nepali Brotherhood of Magicians</strong>, Luis actively contributes to the growth of Nepal's magic community through initiatives like open mics and public shows. Beyond performing, he is also one of the few magicians in Nepal who creates and develops original magic acts, combining creativity, technical skill, and showmanship to create unforgettable experiences.
             </p>
           </div>
         </div>
